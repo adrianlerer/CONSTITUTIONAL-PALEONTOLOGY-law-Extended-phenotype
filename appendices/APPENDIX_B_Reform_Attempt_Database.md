@@ -1,6 +1,9 @@
 # APPENDIX B: Complete Reform Attempt Database (62 cases, 1991-2025)
 
-**Constitutional Paleontology: Tracing the Ancestor's Tale of Legal Doctrines**  
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
 **Author**: Ignacio Adrian Lerer  
 **Date**: October 2025
 

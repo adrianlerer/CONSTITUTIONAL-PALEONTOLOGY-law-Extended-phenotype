@@ -1,5 +1,11 @@
 # APPENDIX D: Peralta Network Analysis Methodology
 
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
+---
+
 ## 1. Overview
 
 **Peralta** is a political network analysis tool with bootstrap validation capabilities, originally developed for studying political actor coalitions and adapted for constitutional reform analysis. The name "Peralta" references the methodological approach of using network clustering to identify stable political coalitions that either support or block constitutional reforms.

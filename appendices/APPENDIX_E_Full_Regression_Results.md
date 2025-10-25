@@ -1,10 +1,16 @@
 # APPENDIX E: Full Regression Results
 
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
+---
+
 ## 1. Overview
 
 This appendix provides complete statistical analysis for the main empirical claim: **Constitutional Lock-in Index (CLI) predicts constitutional reform failure with R² = 0.74**.
 
-All analyses use the 60-case reform database (1991-2023) across 10 countries. Dependent variable is **Reform Success** (0 = Failed, 0.5 = Partial, 1 = Succeeded).
+All analyses use the 62-case labor law reform database (1991-2025) across 4 countries (Argentina, Chile, Brazil, Spain). Dependent variable is **Reform Success** (0 = Failed, 0.5 = Partial, 1 = Succeeded).
 
 ---
 

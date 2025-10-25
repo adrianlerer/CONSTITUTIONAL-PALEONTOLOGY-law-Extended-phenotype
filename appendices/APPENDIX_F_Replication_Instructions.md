@@ -1,5 +1,11 @@
 # APPENDIX F: Replication Instructions
 
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
+---
+
 ## 1. Overview
 
 This appendix provides complete step-by-step instructions for replicating all analyses in "Constitutional Paleontology: Tracing the Ancestor's Tale of Legal Doctrines."

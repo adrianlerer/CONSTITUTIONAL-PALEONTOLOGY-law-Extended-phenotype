@@ -1,5 +1,11 @@
 # APPENDIX C: IusMorfos Calibration and CLI Calculation Methodology
 
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
+---
+
 ## 1. Constitutional Lock-in Index (CLI) Framework Overview
 
 The **Constitutional Lock-in Index (CLI)** is a composite measure (0-1 scale) predicting constitutional reform success through 5 institutional components. The index operationalizes the concept of "institutional lock-in" - the phenomenon where constitutional provisions become effectively irreformable despite lacking explicit entrenchment clauses.

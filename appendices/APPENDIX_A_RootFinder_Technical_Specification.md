@@ -1,5 +1,11 @@
 # APPENDIX A: RootFinder Technical Specification
 
+> **This appendix is part of:**  
+> Lerer, I.A. (2025). Constitutional Paleontology: Tracing the Ancestor's Tale 
+> of Legal Doctrines. SSRN: https://ssrn.com/abstract=5660770
+
+---
+
 ## 1. Algorithm Overview
 
 **RootFinder** is a genealogical tracing tool for judicial doctrine evolution that uses citation network analysis to identify the true ancestral lineage of legal concepts. Unlike traditional doctrinal analysis that relies on secondary sources, RootFinder employs a "Reality Filter Protocol" that verifies citations directly from primary judicial texts.

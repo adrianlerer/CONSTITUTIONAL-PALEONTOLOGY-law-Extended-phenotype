@@ -1,8 +1,8 @@
 # Constitutional Paleontology: Tracing the Ancestor's Tale of Legal Doctrines
 
-**Author**: Ignacio A. Lerer  
-**Status**: SSRN Working Paper (2025)  
-**Repository**: https://github.com/adrianlerer/CONSTITUTIONAL-PALEONTOLOGY-law-Extended-phenotype
+**SSRN Working Paper**: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5660770  
+**Author**: Ignacio Adrian Lerer  
+**Date**: October 2025
 
 ---
 
@@ -34,9 +34,11 @@ constitutional-paleontology/
 │   └── APPENDIX_F_Replication_Instructions.md
 │
 ├── data/                        # (To be added)
-│   ├── reform_attempts_master_60cases.csv
-│   ├── cli_scores_summary.csv
-│   └── sovereignty_globalism_complete_70cases.csv
+│   ├── argentina/historical_reforms_database.csv (23 cases)
+│   ├── chile/ (17 cases)
+│   ├── brazil/ (12 cases)
+│   ├── spain/ (10 cases)
+│   └── cli_scores_summary.csv
 │
 ├── code/                        # (To be added)
 │   ├── rootfinder/              # Citation network analysis
@@ -59,12 +61,13 @@ Complete algorithm specification for genealogical tracing of judicial doctrines:
 - 19th Amendment functional extinction case study (93.3% accuracy)
 - Computational benchmarks for 100-50,000 case databases
 
-### APPENDIX B: Complete Reform Attempt Database (~24KB)
-60-case dataset across 10 countries (1991-2023):
-- Argentina: 0% labor reform success (CLI = 0.87)
-- Brazil: 67% success (CLI = 0.34)
-- Germany: 83% success (CLI = 0.41)
-- Detailed country-by-country analysis with CLI correlations
+### APPENDIX B: Complete Reform Attempt Database (~16KB)
+62-case labor law reform dataset across 4 countries (1991-2025):
+- Argentina: 0% labor reform success (CLI = 0.87, n=23)
+- Chile: 88% success (CLI = 0.15, n=17)
+- Brazil: 67% success (CLI = 0.40, n=12)
+- Spain: 60% success (CLI = 0.35, n=10)
+- Bidirectional reform validation in Chile
 
 ### APPENDIX C: IusMorfos CLI Methodology (~28KB)
 Constitutional Lock-in Index calculation methodology:
@@ -194,15 +197,21 @@ High CLI enables concentrated interest groups to block welfare-improving reforms
 
 ## Citation
 
+Lerer, Ignacio Adrian, Constitutional Paleontology: Tracing the Ancestor's Tale 
+of Legal Doctrines (October 25, 2025). Available at SSRN: 
+https://ssrn.com/abstract=5660770
+
 If you use this research or replication materials, please cite:
 
 ```bibtex
 @article{lerer2025constitutional_paleontology,
-  author = {Lerer, Ignacio A.},
+  author = {Lerer, Ignacio Adrian},
   title = {Constitutional Paleontology: Tracing the Ancestor's Tale of Legal Doctrines},
   journal = {SSRN Electronic Journal},
   year = {2025},
-  url = {https://github.com/adrianlerer/CONSTITUTIONAL-PALEONTOLOGY-law-Extended-phenotype},
+  month = {October},
+  day = {25},
+  url = {https://ssrn.com/abstract=5660770},
   note = {Appendices available at: https://github.com/adrianlerer/CONSTITUTIONAL-PALEONTOLOGY-law-Extended-phenotype}
 }
 ```
